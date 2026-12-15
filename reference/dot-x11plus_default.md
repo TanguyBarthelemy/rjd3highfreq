@@ -82,9 +82,3 @@ and the parameters
 
 If trend_coefs are provided, the other trend-settings are ignored and
 .x11plus_trend() is run.
-
-## Examples
-
-``` r
-q <- x11plus(rjd3toolkit::ABS$X0.2.09.10.M, 12)
-```

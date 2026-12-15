@@ -200,5 +200,4 @@ decomp <- stlplus(
 )
 
 plot(decomp)
-
 ```

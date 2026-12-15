@@ -53,6 +53,10 @@ ic_ratio(
 
   additional arguments for trend adjustment. See ?henderson
 
+## Value
+
+A numeric. The IC-ratio.
+
 ## Details
 
 In the traditional calculation of the IC-ratio, no asymmetric filters
@@ -63,7 +67,8 @@ used for the preliminary trend estimation (see Ladiray and Quenneville
 
 Ladiray, D., Quenneville, B. (2001). The Various Tables. In: Seasonal
 Adjustment with the X-11 Method. Lecture Notes in Statistics, vol 158.
-Springer, New York, NY. https://doi.org/10.1007/978-1-4613-0175-2_5
+Springer, New York, NY.
+[doi:10.1007/978-1-4613-0175-2_5](https://doi.org/10.1007/978-1-4613-0175-2_5)
 
 ## Examples
 

@@ -75,5 +75,4 @@ ts.plot(
   cbind(trend, smoothed_trend),
   col = c("black", "red")
 )
-
 ```

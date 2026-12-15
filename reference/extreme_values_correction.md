@@ -53,6 +53,14 @@ extreme_values_correction(
 
   boolean indicating if the extremities should be cleaned.
 
+## Value
+
+A numeric matrix with two columns, `obs_weight` and
+`correction_factors`. If `series` is a `ts` object, the result is
+returned as a multivariate `ts` object with the corresponding time
+attributes. The number of rows corresponds to the observations in
+`series`.
+
 ## Details
 
 The 'X11' Extreme Values Corrector is used to compute the tables b4,

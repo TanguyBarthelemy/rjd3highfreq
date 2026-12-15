@@ -28,13 +28,13 @@ Source:
 [`DESCRIPTION`](https://github.com/rjdverse/rjd3highfreq/blob/develop/DESCRIPTION)
 
 Palate J (2026). *rjd3highfreq: Seasonal Adjustment of High Frequency
-Data with 'JDemetra+ 3.x'*. R package version 3.0.0,
-<https://github.com/rjdverse/rjd3highfreq>.
+Data with 'JDemetra+ 3.x'*. R package version 3.0.1,
+<https://github.com/rjdverse/rjd3highfreq/>.
 
     @Manual{,
       title = {rjd3highfreq: Seasonal Adjustment of High Frequency Data with 'JDemetra+ 3.x'},
       author = {Jean Palate},
       year = {2026},
-      note = {R package version 3.0.0},
-      url = {https://github.com/rjdverse/rjd3highfreq},
+      note = {R package version 3.0.1},
+      url = {https://github.com/rjdverse/rjd3highfreq/},
     }

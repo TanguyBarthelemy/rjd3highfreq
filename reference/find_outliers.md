@@ -88,7 +88,6 @@ Statistical Society B 55, 559-567. Solution proposed by Brian Monsell
 ## Examples
 
 ``` r
-
 series <- rjd3toolkit::Exports$Malta
 find_outliers(series, critical_value = 3.5, types = c("LS", "WO"))
 #>   index_of_occurence outlier_type
